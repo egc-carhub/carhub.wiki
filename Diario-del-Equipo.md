@@ -9,7 +9,7 @@
 * [Oria Arenas, Jesús](https://github.com/jesoriare) 
 * [Pérez Fernández, Ibai](https://github.com/IbaiPerez)
 * [Robles Borrego, Adrián](https://github.com/AdriRB03)
-* [Sabido Gonzáles, Francisco Manuel](https://github.com/AdriRB03)
+* [Sabido Gonzáles, Francisco Manuel](https://github.com/FcoManuelSabidoGonzalez)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 11  
