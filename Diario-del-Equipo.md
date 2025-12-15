@@ -4,7 +4,6 @@
 * Asignatura: Evolución y gestión de la configuración
 
 ## Miembros del grupo (en orden alfabético según apellido): 
-## Miembros del equipo 
 | [Cobos García, Fernando](https://github.com/Fercobgar) 
 | [Escudero Aldana, David](https://github.com/DavidEscuderoAldana) 
 | [Oria Arenas, Jesus](https://github.com/jesoriare) 
