@@ -4,14 +4,12 @@
 * Asignatura: Evolución y gestión de la configuración
 
 ## Miembros del equipo 
-| Miembro | 
-| ------------- | 
-| [Cobos García, Fernando](https://github.com/Fercobgar)
-| [Escudero Aldana, David](https://github.com/DavidEscuderoAldana) 
-| [Oria Arenas, Jesus](https://github.com/jesoriare)
-| [Perez Fernandez, Ibai](https://github.com/IbaiPerez)
-| [Robles Borrego, Adrián](https://github.com/AdriRB03) 
-| [Sabido Gonzáles, Francisco Manuel](https://github.com/AdriRB03) 
+* [Cobos García, Fernando](https://github.com/Fercobgar) 
+* [Escudero Aldana, David](https://github.com/DavidEscuderoAldana) 
+* [Oria Arenas, Jesus](https://github.com/jesoriare) 
+* [Perez Fernandez, Ibai](https://github.com/IbaiPerez)
+* [Robles Borrego, Adrián](https://github.com/AdriRB03)
+* [Sabido Gonzáles, Francisco Manuel](https://github.com/AdriRB03)
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/egc-carhub/carhub.git) 
