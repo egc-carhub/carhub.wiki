@@ -3,16 +3,6 @@
 * Curso académico: 2024/2025  
 * Asignatura: Evolución y gestión de la configuración  
 
-## Miembros del grupo
-Cobos García, Fernando  
-Escudero Aldana, David  
-Oria Arenas, Jesús  
-Pérez Fernández, Ibai  
-Robles Borrego, Adrián  
-Sabido González, Francisco Manuel  
-
----
-
 ## Indicadores del proyecto
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | Dificultad
